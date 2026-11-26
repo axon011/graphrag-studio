@@ -16,3 +16,8 @@ npm-debug.log*
 
 # OS
 .DS_Store
+
+# local agent notes and build plans
+CLAUDE.md
+AGENT.md
+.agent.md
