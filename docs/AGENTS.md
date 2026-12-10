@@ -1,5 +1,7 @@
 # The librarian crew
 
+> **Status: design document, not implemented.** Today the backend has only `/api/health`, `/api/graph`, `/api/build`, `/api/upload`, `/api/ask` and `/api/reset`, with all state in memory. Everything below describes a planned design (see the Roadmap in the README).
+
 The knowledge graph gives every document a set of topical labels for free (see
 [DATA_MODEL.md](DATA_MODEL.md)). What it cannot give is judgement:
 

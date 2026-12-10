@@ -62,14 +62,14 @@ question entirely and is required before any restructure work
 
 ```bash
 # Windows
-robocopy "C:\Users\Aravind\Desktop\workspace\AI" "C:\dev\corpus-copy" /E /XD .git .venv __pycache__ node_modules
+robocopy "<path-to-corpus>" "<path-to-copy>" /E /XD .git .venv __pycache__ node_modules
 
 # Unix
 rsync -a --exclude .git --exclude .venv --exclude __pycache__ --exclude node_modules \
-      ~/workspace/AI/ ~/dev/corpus-copy/
+      <path-to-corpus>/ <path-to-copy>/
 ```
 
-Then `CORPUS_ROOT=C:/dev/corpus-copy`.
+Then `CORPUS_ROOT=<path-to-copy>`.
 
 ### Start with a subtree
 
