@@ -1,5 +1,7 @@
 # Data model
 
+> **Status: design document, not implemented.** Today the backend has only `/api/health`, `/api/graph`, `/api/build`, `/api/upload`, `/api/ask` and `/api/reset`, with all state in memory. Everything below describes a planned design (see the Roadmap in the README).
+
 Studio v0 kept everything in memory: one `KnowledgeGraph` and an integer document counter.
 This document specifies the SQLite layer that replaces the counter, and the join that turns
 graph entities into document labels.

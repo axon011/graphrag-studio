@@ -53,7 +53,7 @@ Patching around it in Studio would mean not using `load_chunks`, duplicating the
 logic, and leaving the same trap for the next consumer.
 
 Relative rather than absolute keeps the database portable: the same `librarian.db` works
-whether the corpus sits at `C:\Users\...\AI` or `/home/aravind/AI`, with the root supplied by
+whether the corpus sits at `C:\data\corpus` or `/home/user/corpus`, with the root supplied by
 `CORPUS_ROOT` at runtime. Absolute paths would also leak the author's directory layout into
 any published graph.
 
